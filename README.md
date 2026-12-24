@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Theo 👋
+# Hi, I'm Theos 👋
 
 **Windows toolmaker · C++ · C# · PC performance tinkerer**
 
